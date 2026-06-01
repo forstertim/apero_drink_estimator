@@ -2,7 +2,7 @@
 
 A Streamlit web application designed to take the guesswork out of event planning. The Drinks Calculator estimates beverage requirements based on guest arrival times, consumption decay, and attendee preferences. 
 
-The app is publically deployed on Streamlit cloud, so you can run it here: **TBD**
+The app is publically deployed on Streamlit cloud, so you can run it here: [https://aperoestimator.streamlit.app/](https://aperoestimator.streamlit.app/)
 
 Whether you're planning a casual apéro, a corporate event, or a wedding reception, this tool uses probabilistic modeling and configurable physics to generate a highly accurate shopping list.
 
