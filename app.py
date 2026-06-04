@@ -13,6 +13,7 @@ DEFAULT_PARAMS = {
     "num_people": 30,
     "duration_hrs": 3.0,
     "peak_arrival_hrs": 0.5,
+    "arrival_concentration": 15,
     "pct_no_alcohol": 30,
     "pct_mixed": 10,
     "pct_beer": 50,  # 50% beer, 50% wine
